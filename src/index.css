@@ -1,0 +1,229 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #111111fa;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+body {
+    background-color: #111111fa;
+    position: relative;
+    display: flex;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+header {
+    padding: 5px;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    margin: 0 800px 0 0px;
+    font-weight: 400;
+    font-size: 24px;
+    flex-direction: row;
+}
+
+header img {
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+    width: 50px;
+}
+
+header div button {
+    padding: 10px;
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    color: var(--text-main);
+    font-size: 16px;
+}
+
+header div button:hover {
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 58%;
+    max-width: 900px;
+    margin: 0 auto;
+    height: 60%;
+}
+
+#area_texto {
+    min-width: 400px;
+    min-height: 133px;
+    resize: none;
+    background-color: rgb(27, 26, 26);
+    color: var(--text-main);
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    margin: 15px;
+}
+
+#area_texto::placeholder {
+    color: var(--text-muted);
+}
+
+main #scores {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    color: black;
+}
+
+main .background-1 {
+    background-color: rgb(143, 70, 143);
+    border-radius: 12px;
+}
+
+main .background {
+    padding: 20px 60px 10px 10px;
+}
+
+main .background .number {
+    text-align: start;
+    font-size: 34px;
+    padding-bottom: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main .background-2 {
+    background-color: orange;
+    border-radius: 12px;
+}
+
+main .background-3 {
+    background-color: orangered;
+    border-radius: 12px;
+}
+
+main h2 {
+    font-size: 64px;
+}
+
+.checkboxes {
+    display: flex;
+    gap: 6px;
+    font-weight: 400;
+    justify-content: center;
+}
+
+.checkboxes label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+}
+
+.checkboxes p {
+    margin-left: 250px;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+input[type="checkbox"]:checked {
+    background-color: rgb(180, 100, 220);
+    border-color: rgb(180, 100, 220);
+    background-size: contain;
+}
+
+.Letter-Title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-main);
+    text-align: center;
+    margin: 20px 0 16px 0;
+}
+
+#barCharts {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+#barCharts .letter {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+.letters {
+    width: 16px;
+    text-align: left;
+}
+
+.bar {
+    height: 8px;
+    border-radius: 4px;
+    background-color: rgb(180, 100, 220);
+    width: 50%;
+}
+
+.bar-track {
+    flex: 1;
+    background-color: rgb(27, 26, 26);
+    border-radius: 4px;
+    height: 8px;
+}
+
+.value {
+    margin-left: auto;
+    font-size: 14px;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+section button {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 16px auto 0;
+    display: flex;
+}
+
+section button:hover {
+    border-color: var(--text-muted);
+}
